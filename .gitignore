@@ -1,0 +1,23 @@
+# Dependencies & build outputs
+node_modules/
+dist/
+dist-ssr/
+
+# Rust / Tauri build artifacts
+src-tauri/target/
+src-tauri/gen/schemas/
+
+# Generated installers (release .deb packages belong in GitHub Releases)
+*.deb
+*.AppImage
+*.rpm
+
+# Local runtime & editor files
+*.db
+*.db-shm
+*.db-wal
+*.log
+.DS_Store
+.vscode/
+.idea/
+

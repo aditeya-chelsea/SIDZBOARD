@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect x="24" y="24" width="464" height="464" rx="88" fill="#20211F" stroke="#363733" stroke-width="8"/>
+  <rect x="64" y="64" width="384" height="384" rx="56" fill="none" stroke="#2E2F2B" stroke-width="3"/>
+  <!-- Architectural grid ticks -->
+  <line x1="96" y1="176" x2="416" y2="176" stroke="#2D2E2A" stroke-width="3"/>
+  <line x1="96" y1="256" x2="416" y2="256" stroke="#2D2E2A" stroke-width="3"/>
+  <line x1="96" y1="336" x2="416" y2="336" stroke="#2D2E2A" stroke-width="3"/>
+  <!-- Precision instrument waveform -->
+  <polyline points="96,292 162,292 198,214 238,324 282,164 324,268 358,236 416,236"
+            fill="none" stroke="#FAF9F6" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Burnt-orange active telemetry node -->
+  <circle cx="282" cy="164" r="22" fill="#C66B43"/>
+  <circle cx="282" cy="164" r="9" fill="#FAF9F6"/>
+  <!-- Corner calibration mark -->
+  <rect x="96" y="108" width="48" height="10" rx="5" fill="#C66B43"/>
+  <rect x="156" y="108" width="22" height="10" rx="5" fill="#5A5B56"/>
+</svg>
+
